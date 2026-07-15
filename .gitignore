@@ -1,0 +1,8 @@
+node_modules
+.cache
+dist
+public/library/main.pdf
+scripts/reference-path-overrides.local.json
+src-tauri/target
+src-tauri/gen
+*.log
